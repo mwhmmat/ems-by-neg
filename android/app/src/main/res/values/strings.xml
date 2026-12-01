@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">مربی EMS</string>
-    <string name="title_activity_main">مربی EMS</string>
+    <string name="app_name">EMS Coach</string>
+    <string name="title_activity_main">EMS Coach</string>
     <string name="package_name">ir.emscoach.app</string>
     <string name="custom_url_scheme">ir.emscoach.app</string>
 </resources>

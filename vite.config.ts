@@ -10,8 +10,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['logo.png', 'pwa-192.png', 'pwa-512.png'],
       manifest: {
-        name: 'EMS by NEG',
-        short_name: 'EMS by NEG',
+        name: 'EMS Coach',
+        short_name: 'EMS Coach',
         description: 'سامانه مدیریت شاگردان، پکیج‌ها، جلسات، پرداختی‌ها و تغییرات وزن EMS by NEG',
         theme_color: '#1E3A8A',
         background_color: '#F3F5F9',
@@ -36,7 +36,7 @@ export default defineConfig({
         ]
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,woff,woff2,png}'],
+        globPatterns: ['**/*.{js,css,html,svg,woff,woff2,ttf,png}'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024
       }
     })

@@ -1,6 +1,6 @@
 {
   "appId": "ir.emscoach.app",
-  "appName": "EMS by NEG",
+  "appName": "EMS Coach",
   "webDir": "dist",
   "android": {
     "allowMixedContent": false,
